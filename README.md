@@ -88,7 +88,7 @@ Tests cover issue schema validation and default values. An integration test star
 ## Known limitations
 
 - This assessment build does not include authentication or role-based authorization.
-- The UI is optimized for local demonstration and has no seed-data workflow.
+- The standard local setup requires a MongoDB deployment; `npm run demo` provides seeded ephemeral data instead.
 - MongoDB must be available before the API starts.
 
 ## Code0 usage
