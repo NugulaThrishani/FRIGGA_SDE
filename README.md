@@ -54,12 +54,22 @@ npm run dev
 
 Open `http://localhost:5173`. The API runs at `http://localhost:5000`.
 
+To launch a self-contained demo with seeded reports and an ephemeral MongoDB database:
+
+```bash
+npm run demo
+```
+
 ### Run production build
 
 ```bash
 npm run build
 npm start
 ```
+
+## Demonstration
+
+![Campus Connect application](docs/campus-connect-demo.png)
 
 ## Testing
 
